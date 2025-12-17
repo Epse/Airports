@@ -90978,7 +90978,7 @@
         "city": "Mont-de-l'Enclus",
         "state": "Wallonia",
         "country": "BE",
-        "elevation": 49,
+        "elevation": 41,
         "lat": 50.7401008606,
         "lon": 3.4848999977,
         "tz": "Europe/Brussels"
@@ -91014,7 +91014,7 @@
         "city": "Antwerp",
         "state": "Flanders",
         "country": "BE",
-        "elevation": 39,
+        "elevation": 32,
         "lat": 51.1893997192,
         "lon": 4.4602799416,
         "tz": "Europe/Brussels"
@@ -91026,7 +91026,7 @@
         "city": "Beauvechain",
         "state": "Wallonia",
         "country": "BE",
-        "elevation": 370,
+        "elevation": 362,
         "lat": 50.7585983276,
         "lon": 4.7683300972,
         "tz": "Europe/Brussels"
@@ -91050,7 +91050,7 @@
         "city": "Kleine Brogel",
         "state": "Flanders",
         "country": "BE",
-        "elevation": 200,
+        "elevation": 192,
         "lat": 51.1683006287,
         "lon": 5.4699997902,
         "tz": "Europe/Brussels"
@@ -91086,7 +91086,7 @@
         "city": "Brussels",
         "state": "Flanders",
         "country": "BE",
-        "elevation": 184,
+        "elevation": 175,
         "lat": 50.9014015198,
         "lon": 4.4844398499,
         "tz": "Europe/Brussels"
@@ -91098,7 +91098,7 @@
         "city": "Brasschaat",
         "state": "Flanders",
         "country": "BE",
-        "elevation": 76,
+        "elevation": 68,
         "lat": 51.340801239,
         "lon": 4.5043997765,
         "tz": "Europe/Brussels"
@@ -91122,7 +91122,7 @@
         "city": "Bertrix",
         "state": "Wallonia",
         "country": "BE",
-        "elevation": 1514,
+        "elevation": 1503,
         "lat": 49.8917007446,
         "lon": 5.2238898277,
         "tz": "Europe/Brussels"
@@ -91158,7 +91158,7 @@
         "city": "Cerfontaine",
         "state": "Wallonia",
         "country": "BE",
-        "elevation": 961,
+        "elevation": 943,
         "lat": 50.1528015137,
         "lon": 4.3872199059,
         "tz": "Europe/Brussels"
@@ -91170,7 +91170,7 @@
         "city": "Brussels",
         "state": "Wallonia",
         "country": "BE",
-        "elevation": 614,
+        "elevation": 606,
         "lat": 50.4592018127,
         "lon": 4.4538202286,
         "tz": "Europe/Brussels"
@@ -91218,7 +91218,7 @@
         "city": "Diest",
         "state": "Flanders",
         "country": "BE",
-        "elevation": 100,
+        "elevation": 92,
         "lat": 50.9991989136,
         "lon": 5.065559864,
         "tz": "Europe/Brussels"
@@ -91230,7 +91230,7 @@
         "city": "Koksijde",
         "state": "Flanders",
         "country": "BE",
-        "elevation": 20,
+        "elevation": 11,
         "lat": 51.0903015137,
         "lon": 2.652780056,
         "tz": "Europe/Brussels"
@@ -91242,7 +91242,7 @@
         "city": "Florennes",
         "state": "Wallonia",
         "country": "BE",
-        "elevation": 935,
+        "elevation": 927,
         "lat": 50.2433013916,
         "lon": 4.6458301544,
         "tz": "Europe/Brussels"
@@ -91254,7 +91254,7 @@
         "city": "Grimbergen",
         "state": "Flanders",
         "country": "BE",
-        "elevation": 70,
+        "elevation": 62,
         "lat": 50.9494018555,
         "lon": 4.3933300972,
         "tz": "Europe/Brussels"
@@ -91266,7 +91266,7 @@
         "city": "Geraardsbergen",
         "state": "Flanders",
         "country": "BE",
-        "elevation": 56,
+        "elevation": 45,
         "lat": 50.7555999756,
         "lon": 3.8638899326,
         "tz": "Europe/Brussels"
@@ -91290,7 +91290,7 @@
         "city": "Hoevenen",
         "state": "Flanders",
         "country": "BE",
-        "elevation": 10,
+        "elevation": 2,
         "lat": 51.306098938,
         "lon": 4.3872199059,
         "tz": "Europe/Brussels"
@@ -91314,7 +91314,7 @@
         "city": "Balen",
         "state": "Flanders",
         "country": "BE",
-        "elevation": 131,
+        "elevation": 123,
         "lat": 51.1782989502,
         "lon": 5.2209200859,
         "tz": "Europe/Brussels"
@@ -91326,7 +91326,7 @@
         "city": "Wevelgem",
         "state": "Flanders",
         "country": "BE",
-        "elevation": 64,
+        "elevation": 55,
         "lat": 50.817199707,
         "lon": 3.2047200203,
         "tz": "Europe/Brussels"
@@ -91350,7 +91350,7 @@
         "city": "Leopoldsburg",
         "state": "Flanders",
         "country": "BE",
-        "elevation": 207,
+        "elevation": 199,
         "lat": 51.1194000244,
         "lon": 5.3008298874,
         "tz": "Europe/Brussels"
@@ -91362,7 +91362,7 @@
         "city": "Liege",
         "state": "Wallonia",
         "country": "BE",
-        "elevation": 659,
+        "elevation": 651,
         "lat": 50.6374015808,
         "lon": 5.4432201385,
         "tz": "Europe/Brussels"
@@ -91398,7 +91398,7 @@
         "city": "Brussels",
         "state": "Flanders",
         "country": "BE",
-        "elevation": 184,
+        "elevation": 175,
         "lat": 50.901389,
         "lon": 4.484444,
         "tz": "Europe/Brussels"
@@ -91434,7 +91434,7 @@
         "city": "Moorsele",
         "state": "Flanders",
         "country": "BE",
-        "elevation": 66,
+        "elevation": 57,
         "lat": 50.8527984619,
         "lon": 3.1473100185,
         "tz": "Europe/Brussels"
@@ -91458,7 +91458,7 @@
         "city": "Namur",
         "state": "Wallonia",
         "country": "BE",
-        "elevation": 594,
+        "elevation": 586,
         "lat": 50.4879989624,
         "lon": 4.7689199448,
         "tz": "Europe/Brussels"
@@ -91494,7 +91494,7 @@
         "city": "Ostend",
         "state": "Flanders",
         "country": "BE",
-        "elevation": 13,
+        "elevation": 7,
         "lat": 51.1988983154,
         "lon": 2.8622200489,
         "tz": "Europe/Brussels"
@@ -91506,7 +91506,7 @@
         "city": "Saint Ghislain",
         "state": "Wallonia",
         "country": "BE",
-        "elevation": 75,
+        "elevation": 67,
         "lat": 50.4575004578,
         "lon": 3.8202800751,
         "tz": "Europe/Brussels"
@@ -91518,7 +91518,7 @@
         "city": "Saint Hubert",
         "state": "Wallonia",
         "country": "BE",
-        "elevation": 1930,
+        "elevation": 1839,
         "lat": 50.035900116,
         "lon": 5.404250145,
         "tz": "Europe/Brussels"
@@ -91542,7 +91542,7 @@
         "city": "Spa",
         "state": "Wallonia",
         "country": "BE",
-        "elevation": 1581,
+        "elevation": 1534,
         "lat": 50.4824981689,
         "lon": 5.910299778,
         "tz": "Europe/Brussels"
@@ -91554,7 +91554,7 @@
         "city": "Sint Truiden",
         "state": "Flanders",
         "country": "BE",
-        "elevation": 246,
+        "elevation": 238,
         "lat": 50.7919006348,
         "lon": 5.2016701698,
         "tz": "Europe/Brussels"
@@ -91566,7 +91566,7 @@
         "city": "Saint Hubert",
         "state": "Wallonia",
         "country": "BE",
-        "elevation": 1930,
+        "elevation": 1922,
         "lat": 50.0344009399,
         "lon": 5.4408102036,
         "tz": "Europe/Brussels"
@@ -91578,7 +91578,7 @@
         "city": "Tienen",
         "state": "Flanders",
         "country": "BE",
-        "elevation": 246,
+        "elevation": 238,
         "lat": 50.7817001343,
         "lon": 4.9577798843,
         "tz": "Europe/Brussels"
@@ -91590,7 +91590,7 @@
         "city": "Verviers",
         "state": "Wallonia",
         "country": "BE",
-        "elevation": 1099,
+        "elevation": 1091,
         "lat": 50.5526008606,
         "lon": 5.8550300598,
         "tz": "Europe/Brussels"
@@ -91602,7 +91602,7 @@
         "city": "Tournai",
         "state": "Wallonia",
         "country": "BE",
-        "elevation": 161,
+        "elevation": 153,
         "lat": 50.5297012329,
         "lon": 3.4945499897,
         "tz": "Europe/Brussels"
@@ -91614,7 +91614,7 @@
         "city": "Ursel",
         "state": "Flanders",
         "country": "BE",
-        "elevation": 95,
+        "elevation": 87,
         "lat": 51.1441993713,
         "lon": 3.4755599499,
         "tz": "Europe/Brussels"
@@ -91626,7 +91626,7 @@
         "city": "Weelde",
         "state": "Flanders",
         "country": "BE",
-        "elevation": 105,
+        "elevation": 97,
         "lat": 51.3947982788,
         "lon": 4.9601898193,
         "tz": "Europe/Amsterdam"
@@ -91638,7 +91638,7 @@
         "city": "Hasselt",
         "state": "Flanders",
         "country": "BE",
-        "elevation": 141,
+        "elevation": 133,
         "lat": 50.9700012207,
         "lon": 5.3750700951,
         "tz": "Europe/Brussels"
@@ -91650,7 +91650,7 @@
         "city": "Zoersel",
         "state": "Flanders",
         "country": "BE",
-        "elevation": 53,
+        "elevation": 45,
         "lat": 51.2647018433,
         "lon": 4.7533302307,
         "tz": "Europe/Brussels"
@@ -91674,7 +91674,7 @@
         "city": "Genk",
         "state": "Flanders",
         "country": "BE",
-        "elevation": 278,
+        "elevation": 270,
         "lat": 51.0153999329,
         "lon": 5.5264701843,
         "tz": "Europe/Brussels"
@@ -102690,7 +102690,7 @@
         "city": "Winseler",
         "state": "Wiltz",
         "country": "LU",
-        "elevation": 1522,
+        "elevation": 1502,
         "lat": 49.981098175,
         "lon": 5.9177799225,
         "tz": "Europe/Luxembourg"
@@ -102702,7 +102702,7 @@
         "city": "Useldange",
         "state": "Redange",
         "country": "LU",
-        "elevation": 928,
+        "elevation": 925,
         "lat": 49.7686004639,
         "lon": 5.9655599594,
         "tz": "Europe/Luxembourg"
